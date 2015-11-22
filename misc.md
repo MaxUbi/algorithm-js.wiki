@@ -11,7 +11,7 @@ Above are per-point detection.
 
 - series detection
   - to avoid noise
-  - see if there is stand or sit, pitch or not, twist or not.
+  - see if there is stand or sit, how many head pitch and body twistes
 
 
 - if there is stand, assume user take a break, and respond break
