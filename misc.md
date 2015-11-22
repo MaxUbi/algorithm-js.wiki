@@ -1,31 +1,27 @@
-1. svm -> determine sit/stand
+1. svm -> determine sit/stand, **per-point**
 
-2. compute angle, and see if head pitch or body twist based on the condition from papers
-
-
--------
-
-Above are per-point detection.
+2. compute angle, and see if head pitch or body twist based on the condition from papers **per-point**
 
 
 
-- series detection
+
+3. series detection
   - to avoid noise
   - see if there is stand or sit, how many head pitch and body twistes
 
 
-- if there is stand, assume user take a break
+4. if there is stand, assume user take a break
     - if user sits, and based on the number of head pitches and body twists, give a score based on rules we define.
 
 
-- update the database
+5. update the database
 
-- update the memory cache about today avg_score
+6. update the memory cache about today avg_score
 
 
-- if there is any error, return request with error
+7. if there is any error, return request with error
 
-- finish the request.
+8. finish the request.
 
 
 
