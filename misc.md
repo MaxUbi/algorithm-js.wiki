@@ -14,8 +14,10 @@ Above are per-point detection.
   - see if there is stand or sit, how many head pitch and body twistes
 
 
-- if there is stand, assume user take a break, and respond break
-- if user sits, and based on the number of head pitches and body twists, give a score based on rules we define.
+- if there is stand, assume user take a break
+    - if user sits, and based on the number of head pitches and body twists, give a score based on rules we define.
+
+
 - update the database
 
 - update the memory cache about today avg_score
