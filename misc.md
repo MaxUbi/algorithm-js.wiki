@@ -32,7 +32,7 @@ Above are per-point detection.
 
 ----
 
-on the client, is the user is absent, then no post.
+on the client, if the user is absent, then no post.
 
 
 
