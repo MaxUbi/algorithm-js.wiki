@@ -22,6 +22,9 @@ Above are per-point detection.
 
 - update the memory cache about today avg_score
 
+
+- if there is any error, return request with error
+
 - finish the request.
 
 
