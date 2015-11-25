@@ -14,6 +14,7 @@
     - if user sits, and based on the number of head pitches and body twists, give a score based on rules we define.
 
 
+
 5. update the database
 
 6. update the memory cache about today avg_score
