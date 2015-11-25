@@ -7,7 +7,7 @@ npm install 2015-cse218-group5-algorithm --save
 var algorithm = require('2015-cse218-group5-algorithm');
 //
 // req.body.points
-algorithm(points, function(err, score){
+algorithm(points, function(err, score, break){
 	//do stuff;
 });
 ```
